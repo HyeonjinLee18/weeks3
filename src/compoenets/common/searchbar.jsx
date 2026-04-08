@@ -1,8 +1,7 @@
-function SearchBar({ value, onChange, onSearch }) {
+function SearchBar({ value}) {
   return (
     <div>
-      <input value={value} onChange={onChange} />
-      <button onClick={onSearch}>검색</button>
+      <input value={value}/>
     </div>
   );
 }
